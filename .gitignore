@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+src-tauri/target/
+
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.env
+.env.*
+!.env.example
+
+# Ferramentas de IA, telemetria e caches locais
+graft/
+.claude/
+.trail/
+*.db
+*.sqlite
+integrations.json
+omdb_ratings_cache.json
+
+# Binários grandes do MPV (distribuídos via GitHub Releases)
+src-tauri/mpv.exe
+src-tauri/d3dcompiler_43.dll
+
+graft/
+src-tauri/mpv.exe
+src-tauri/d3dcompiler_43.dll
